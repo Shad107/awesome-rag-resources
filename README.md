@@ -70,6 +70,7 @@ RAG combines the power of large language models with external knowledge retrieva
 - [Pinecone RAG Guide](https://www.pinecone.io/learn/retrieval-augmented-generation/) - Comprehensive introduction
 - [Anthropic RAG Cookbook](https://github.com/anthropics/anthropic-cookbook/tree/main/misc/retrieval_augmented_generation) - RAG with Claude
 - [OpenAI RAG Best Practices](https://platform.openai.com/docs/guides/optimizing-llm-accuracy) - Official optimization guide
+- [ContextForge RAG](https://github.com/codegraphtheory/context-forge-rag) - Installable Hermes Agent profile for production RAG architecture, evaluation planning, observability, and implementation-ready delivery specs
 
 ## Benchmarks & Evaluation
 
