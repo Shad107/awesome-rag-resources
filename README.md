@@ -77,6 +77,7 @@ RAG combines the power of large language models with external knowledge retrieva
 - [ARES](https://github.com/stanford-futuredata/ARES) - Automated RAG evaluation system
 - [RGB Benchmark](https://arxiv.org/abs/2309.01431) - Retrieval-augmented generation benchmark
 - [RECALL Benchmark](https://arxiv.org/abs/2311.08147) - Benchmark for LLM robustness to external context
+- [AICC Bench](https://arxiv.org/abs/2612.30293) - Evaluates when to retrieve new evidence and whether spoken answers arrive in time in full-duplex conversations
 - [TruLens](https://github.com/truera/trulens) - Evaluation and tracking for LLM apps
 - [DeepEval](https://github.com/confident-ai/deepeval) - Unit testing framework for LLMs
 
